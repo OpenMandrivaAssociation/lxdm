@@ -28,7 +28,7 @@ A lightweight dropped-in replacement for GDM or KDM.
 
 %prep
 %setup -q
-%patch0 -p0 -b .mdv~
+%patch 0 -p0 -b .mdv~
 #rm data/lxdm.conf
 
 %build
